@@ -1,8 +1,8 @@
-black~=26.10
+black~=26.12
 build~=1.6
 invoke~=3.0
 isort>=9.0.2,<10
-mypy~=2.4
+mypy~=2.5
 pytest~=9.2
 pytest-cov~=7.1
 ruff~=0.17
